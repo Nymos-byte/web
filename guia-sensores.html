@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía de Seguridad: Router</title>
+    <link rel="icon" href="imagenes/candado.jpg" type="image/jpg">
+    <style>
+        :root {
+            --primary-bg: #f0f4f8;      
+            --header-bg: #0a2540;       
+            --nav-bg: #113355;          
+            --text-main: #1c2d3d;       
+            --text-muted: #4a5c6d;      
+            --accent-color: #007bff;    
+            --accent-hover: #0056b3;    
+            --border-color: #cce0ff;    
+            --card-bg: #ffffff;         
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--primary-bg);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+
+        .top-bar {
+            background-color: var(--header-bg);
+            color: #ffffff;
+            padding: 15px 5%;
+            font-size: 28px;
+            font-weight: 900;
+            text-transform: uppercase;
+        }
+
+        main {
+            max-width: 800px;
+            margin: 120px auto 40px auto; 
+            padding: 0 20px;
+            background-color: white;
+            padding-bottom: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+
+        .btn-home {
+            display: inline-block;
+            background-color: var(--header-bg);
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            margin-top: 20px;
+            margin-bottom: 20px;
+        }
+
+        .guide-header {
+            text-align: center;
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        .guide-header h1 {
+            color: var(--header-bg);
+            font-size: 36px;
+        }
+
+        .guide-header img {
+            border-radius: 8px;
+            margin-top: 10px;
+        }
+
+        h2 {
+            color: var(--nav-bg);
+            border-left: 5px solid var(--accent-color);
+            padding-left: 15px;
+            margin-top: 40px;
+        }
+
+        .step-box {
+            background-color: #f9fbff;
+            border: 1px solid var(--border-color);
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 6px;
+        }
+
+        .step-box h3 {
+            margin-top: 0;
+            color: var(--accent-color);
+        }
+
+        .nav-buttons {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 2px solid var(--border-color);
+        }
+
+        .btn-nav {
+            background-color: var(--accent-color);
+            color: white;
+            padding: 12px 24px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .btn-nav:hover {
+            background-color: var(--accent-hover);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="top-bar">Ciberseguridad Básica</div>
+    </header>
+
+    <main>
+        <a href="index.html#dispositivos" class="btn-home">← Volver a todos los dispositivos</a>
+
+        <div class="guide-header">
+            <h1>Proteger tu Router (El Corazón de tu Internet)</h1>
+            <img src="imagenes/router.jpg" alt="Router" width="200">
+        </div>
+
+        <section>
+            <h2>¿Por qué es un riesgo?</h2>
+            <p>El router es el aparato que te da tu compañía de internet (como Telmex, Izzi, Totalplay). Es la puerta principal de tu casa hacia el mundo digital. Si alguien tiene la contraseña de este aparato, es como si le dieras las llaves de tu hogar: podrán ver qué haces, robar tu información o meterse a tus otros dispositivos. Por eso, debes cambiar la cerradura que trae de fábrica.</p>
+        </section>
+
+        <section>
+            <h2>Manual Paso a Paso para Asegurarlo</h2>
+            
+            <div class="step-box">
+                <h3>Paso 1: Encuentra la "llave secreta" en tu aparato</h3>
+                <p>Ve a donde está conectado tu router y voltéalo. En la parte de atrás o debajo, verás una etiqueta o estampa. Busca algo que diga <strong>"Dirección IP"</strong> (son números separados por puntos, casi siempre <strong>192.168.1.254</strong> o <strong>192.168.1.1</strong>). Ahí mismo busca el <strong>"Usuario"</strong> (suele ser 'admin' o 'TELMEX') y la <strong>"Contraseña"</strong> (o Web Key).</p>
+            </div>
+            <div class="step-box">
+                <h3>Paso 2: Entra a la página de control de tu router</h3>
+                <p>En tu computadora o celular (asegúrate de estar conectado al Wi-Fi de tu casa), abre tu navegador de internet (como Google Chrome o Safari). En la barra de hasta arriba, donde normalmente escribes "www.google.com", borra todo y escribe únicamente los números que encontraste en el paso anterior (ejemplo: 192.168.1.254) y presiona "Ir" o "Enter".</p>
+            </div>
+            <div class="step-box">
+                <h3>Paso 3: Inicia sesión con los datos de fábrica</h3>
+                <p>Te aparecerá una pantalla de tu compañía de internet pidiendo un nombre de usuario y una contraseña. Escribe exactamente los datos que copiaste de la etiqueta del Paso 1. Si los pones bien, entrarás al panel de control de tu casa.</p>
+            </div>
+            <div class="step-box">
+                <h3>Paso 4: Cambia el nombre de tu Wi-Fi (SSID)</h3>
+                <p>En el menú de la página, busca palabras como <strong>"WLAN"</strong>, <strong>"Wi-Fi"</strong>, o <strong>"Red Inalámbrica"</strong>. Verás un recuadro que dice "Nombre de la red" o "SSID". Bórralo y pon un nombre divertido o genérico (no uses tu apellido ni tu dirección).</p>
+            </div>
+            <div class="step-box">
+                <h3>Paso 5: Cambia la contraseña de tu Wi-Fi</h3>
+                <p>Ahí mismo abajo del nombre, verás la opción de "Contraseña" (o Clave precompartida WPA). Borra la que trae de fábrica y escribe una frase larga que sea fácil de recordar para ti, pero imposible para otros (ejemplo: <em>ElGatoAzulSaltaAlto2026</em>).</p>
+            </div>
+            <div class="step-box">
+                <h3>Paso 6: Crea tu "Red de Invitados"</h3>
+                <p>En ese mismo apartado de Wi-Fi o Red Inalámbrica, busca una pestaña que diga <strong>"Red de invitados"</strong> o <strong>"Guest Network"</strong>. Actívala, ponle un nombre como "Invitados_Casa" y asígnale una contraseña diferente a la principal. <strong>Importante:</strong> Aquí es donde vas a conectar tus focos, teles y aparatos inteligentes para mantenerlos lejos de tus datos bancarios.</p>
+            </div>
+            <div class="step-box">
+                <h3>Paso 7: Guarda los cambios y reconéctate</h3>
+                <p>Busca en la parte de abajo el botón de <strong>"Guardar"</strong> o <strong>"Aplicar cambios"</strong>. Al hacerlo, el router se reiniciará y el internet se cortará en tu celular. No te asustes, es normal. Solo ve a los ajustes de tu teléfono, busca el nuevo nombre que le pusiste a tu Wi-Fi, pon tu nueva contraseña y ¡listo! Tu casa ahora tiene una puerta blindada.</p>
+            </div>
+
+        </section>
+
+        <div class="nav-buttons">
+            <a href="index.html#dispositivos" class="btn-nav">← Regresar a dispositivos</a>
+            <a href="guia-celular.html" class="btn-nav">Siguiente: Smartphone →</a>
+        </div>
+    </main>
+</body>
+</html>
